@@ -8,6 +8,17 @@ Packaging Status
 .. image:: https://repology.org/badge/vertical-allrepos/intel-media-sdk.svg
     :target: https://repology.org/project/intel-media-sdk/versions
 
+Arch Linux*
+======================
+
+Runtime environment::
+
+  pacman -S intel-media-sdk
+
+Development environment::
+
+  pacman -S libmfx
+
 Debian* Unstable
 ======================
 
@@ -31,24 +42,24 @@ Fedora* 31 or later
 
 Runtime environment::
 
-  sudo dnf install intel-mediasdk
-  sudo dnf install https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
-  sudo dnf install intel-media-driver
+  dnf install intel-mediasdk
+  dnf install https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
+  dnf install intel-media-driver
 
 Development environment::
 
-  sudo dnf install intel-mediasdk-devel intel-mediasdk-utils (?)
+  dnf install intel-mediasdk-devel intel-mediasdk-utils (?)
 
 openSUSE* 15 or later
 ======================
 
 Runtime environment::
 
-  sudo zypper install intel-media-driver libmfx1
+  zypper install intel-media-driver libmfx1
 
 Development environment::
 
-  sudo zypper install libmfx-devel
+  zypper install libmfx-devel
 
 Ubuntu* 19.04 or later
 ======================
