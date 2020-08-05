@@ -21,6 +21,35 @@ Development environment::
 
   sudo dnf install intel-mediasdk-devel intel-mediasdk-utils (?)
 
+openSUSE* 15 or later
+======================
+
+Runtime environment::
+
+  sudo zypper install intel-media-driver libmfx1
+
+Development environment::
+
+  sudo zypper install libmfx-devel
+
+Debian* Unstable
+======================
+
+Runtime environment::
+
+  apt-get install -y libmfx1
+  apt-get install -y \
+    intel-media-va-driver \
+    libigfxcmrt7 \
+    libva-drm2 \
+    libva-x11-2
+
+Development environment::
+
+  apt-get install -y \
+    libmfx-dev \
+    libmfx-tools
+
 Ubuntu* 19.04 or later
 ======================
 
@@ -31,7 +60,7 @@ Runtime environment::
     intel-media-va-driver-non-free \
     libigfxcmrt7 \
     libva-drm2 \
-    libva-x11-2 \
+    libva-x11-2
 
 Development environment::
 
