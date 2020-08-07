@@ -48,7 +48,7 @@ Runtime environment::
 
 Development environment::
 
-  dnf install intel-mediasdk-devel intel-mediasdk-utils (?)
+  dnf install intel-mediasdk-devel
 
 openSUSE* 15 or later
 ======================
