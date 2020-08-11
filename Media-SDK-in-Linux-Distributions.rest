@@ -92,3 +92,16 @@ Development environment::
   apt-get install -y \
     libmfx-dev \
     libmfx-tools
+
+Intel Graphics Repositories
+======================
+
+Installation guides:
+https://dgpu-docs.intel.com/installation-guides/index.html
+
+Supported platforms:
+
+- Red Hat 8.2
+- Red Hat 8.1
+- SUSE 15 SP1
+- Ubuntu 20.04 (focal)
